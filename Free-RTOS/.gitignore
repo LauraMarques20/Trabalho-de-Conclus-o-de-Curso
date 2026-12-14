@@ -1,0 +1,12 @@
+# ambiente
+.env
+
+# python
+__pycache__/
+*.pyc
+
+# arquivos de saída
+dados.json
+
+# ambiente virtual 
+venv/
